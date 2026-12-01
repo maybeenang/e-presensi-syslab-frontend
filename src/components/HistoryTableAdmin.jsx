@@ -1,7 +1,6 @@
 /* eslint-disable react/prop-types */
 import { Chip } from "@material-tailwind/react";
 
-// eslint-disable-next-line react/prop-types
 export const HistoryTableAdmin = ({ data }) => {
   const headTable = ["No", "Tanggal", "Jam Masuk", "Jam Keluar", "Keterangan"];
 

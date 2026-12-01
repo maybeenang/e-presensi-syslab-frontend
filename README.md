@@ -1,34 +1,37 @@
-# e-presensi-syslab-frontend
+# NusaLab e-Presensi Frontend
 
-Frontend web for the **Syslab e-Presensi** (electronic attendance) system: a React + Vite app with Tailwind CSS (Material Tailwind), SWR data fetching, and date handling via dayjs.
+Frontend web application for **NusaLab e-Presensi** (electronic staff attendance system), built with React 18, Vite, Tailwind CSS, Material Tailwind, and SWR.
 
 ## Features
 
-- Attendance management UI for Syslab staff
-- SWR for data fetching and caching
-- react-tailwindcss-datepicker for date range picking
-- Toast notifications with react-hot-toast
+- Employee login, registration, and session refresh via JWT + HTTP-only cookie
+- Daily attendance dashboard with summary counters (`Hadir`, `Terlambat`, `Izin`, `Tidak Hadir`) and active check-in / leave actions
+- Personal attendance history with month filtering and editable employee profile
+- Admin portal for monitoring employee attendance logs, managing staff records, and creating attendance schedules
 
 ## Tech Stack
 
 | Component | Technology |
 |---|---|
 | Framework | React 18 + Vite |
-| Styling | Tailwind CSS + @material-tailwind/react |
-| Data | SWR + axios |
-| Routing | react-router-dom v6 |
-| Dates | dayjs |
+| Styling | Tailwind CSS + `@material-tailwind/react` |
+| Data | SWR + `axios` |
+| Routing | `react-router-dom` v6 |
+| Dates | `dayjs` |
 
 ## Installation
 
 ```bash
 npm install
+cp .env.example .env
 ```
+
+Update `VITE_API_URL` in `.env` to point to the backend REST API server.
 
 ## Running
 
 ```bash
-npm run dev      # Vite dev server (exposed on host)
+npm run dev      # Vite dev server
 npm run build    # production build
 npm run preview  # preview the build
 ```
@@ -42,8 +45,8 @@ npm run lint
 ## Project Structure
 
 ```
-├── index.html           # App shell (title: Syslab e-Presensi)
-├── src/                 # React source (main.jsx entry)
+├── index.html           # App shell (title: NusaLab e-Presensi)
+├── src/                 # Pages, components, SWR hooks, auth context, assets
 ├── vite.config.js
 └── package.json
 ```

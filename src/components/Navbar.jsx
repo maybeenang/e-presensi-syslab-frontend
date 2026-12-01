@@ -1,6 +1,6 @@
 import * as MaterialIcon from "react-icons/md";
 import { NavLink, useNavigate } from "react-router-dom";
-import logo from "../assets/img/logo-putih.png";
+import logo from "../assets/img/logo-putih.svg";
 import { Button } from "@material-tailwind/react";
 import { axiosInstance } from "../utils/axios";
 import { useUser } from "../hooks/useUser";
@@ -27,7 +27,7 @@ export const Navbar = () => {
       <nav className="flex h-full flex-col border-r shadow-md ">
         <div className="flex items-center justify-between gap-2 px-5 py-3">
           <div className="mx-auto w-52">
-            <img src={logo} alt="" onClick={() => console.log(user.roles)} />
+            <img src={logo} alt="NusaLab e-Presensi" />
           </div>
         </div>
         <div className="flex flex-col items-center gap-5 px-5 py-5 md:items-start">
@@ -57,7 +57,7 @@ export const Navbar = () => {
             if (role.role === "Admin") {
               return (
                 <NavLink
-                  key={role}
+                  key={role.role}
                   to={"/admin"}
                   className="flex w-min items-center justify-center gap-2 rounded-md px-3 py-3 transition-all hover:bg-indigo-900 md:w-full md:justify-start md:py-2"
                 >

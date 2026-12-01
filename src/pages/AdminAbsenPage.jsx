@@ -117,7 +117,7 @@ export const AdminAbsenPage = () => {
         open: true,
         color: "blue",
       }));
-      const res = await axiosPrivateInstance.post(
+      await axiosPrivateInstance.post(
         `/api/admin/absen`,
         bodyRequest,
         {
@@ -164,7 +164,7 @@ export const AdminAbsenPage = () => {
 
   const handleDelete = async (id) => {
     try {
-      const res = await axiosPrivateInstance.delete(`/api/admin/absen/${id}`, {
+      await axiosPrivateInstance.delete(`/api/admin/absen/${id}`, {
         withCredentials: true,
         headers: {
           Authorization: `Bearer ${user?.accessToken}`,

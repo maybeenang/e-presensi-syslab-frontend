@@ -8,9 +8,7 @@ export const RootLayout = () => {
   const location = useLocation();
   return user?.accessToken ? (
     <div className="bg-gray-100">
-      <div
-        className={`m-auto flex  bg-indigo-50 bg-[url('./src/assets/img/bg.png')] bg-contain`}
-      >
+      <div className="m-auto flex min-h-screen bg-indigo-50">
         <Navbar />
         <Toaster />
         <Outlet />

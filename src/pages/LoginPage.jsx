@@ -1,5 +1,5 @@
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
-import logo from "../assets/img/logo.png";
+import logo from "../assets/img/logo.svg";
 import { Toaster, toast } from "react-hot-toast";
 import { useEffect, useRef, useState } from "react";
 import { axiosInstance } from "../utils/axios";
@@ -81,7 +81,7 @@ export const LoginPage = () => {
         <h2 className="text-center text-3xl font-bold leading-9 tracking-tight  text-indigo-600">
           e-Presensi
         </h2>
-        <p className="text-center text-indigo-800">Cabang Lampung </p>
+        <p className="text-center text-indigo-800">Operasional Lab Terintegrasi</p>
       </div>
       <form action="" className="">
         <div className="mt-5  sm:mx-auto sm:w-full sm:max-w-sm ">
@@ -155,7 +155,7 @@ export const LoginPage = () => {
       </form>
       <div className="mt-20 ">
         <p className="text-center text-sm text-gray-500">
-          Kuliah Praktik ITERA 2023 | Sistem Presensi
+          NusaLab | Sistem Presensi Karyawan
         </p>
       </div>
     </div>
