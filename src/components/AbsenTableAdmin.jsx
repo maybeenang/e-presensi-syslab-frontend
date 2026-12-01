@@ -1,5 +1,4 @@
 /* eslint-disable react/prop-types */
-// eslint-disable-next-line react/prop-types
 export const AbsenTableAdmin = ({ data }) => {
   const headTable = ["No", "Tanggal", "Jam Masuk", "Jam Batas", "Jam Keluar"];
 

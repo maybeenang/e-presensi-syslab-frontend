@@ -7,8 +7,7 @@ import {
   Spinner,
   Typography,
 } from "@material-tailwind/react";
-import userImg from "../assets/img/userProfile.jpg";
-// import { bg } from "../assets/img/bg.png";
+import userImg from "../assets/img/userProfile.png";
 import { CardAbsen } from "../components/atoms/CardAbsen";
 import { useUser } from "../hooks/useUser";
 import { useAbsen } from "../hooks/useAbsen";

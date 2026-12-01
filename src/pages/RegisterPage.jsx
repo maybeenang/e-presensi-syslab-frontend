@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
-import logo from "../assets/img/logo.png";
+import logo from "../assets/img/logo.svg";
 import { useState } from "react";
 import { Toaster, toast } from "react-hot-toast";
 import { axiosInstance } from "../utils/axios";
@@ -52,7 +52,7 @@ export const RegisterPage = () => {
         <h2 className=" text-center text-3xl font-bold text-indigo-500">
           e-Presensi
         </h2>
-        <p className="text-center text-indigo-800">Cabang Lampung </p>
+        <p className="text-center text-indigo-800">Operasional Lab Terintegrasi</p>
       </div>
       <form action="" className="">
         <div className="sm:mx-auto sm:w-full sm:max-w-sm ">

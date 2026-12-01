@@ -7,7 +7,7 @@ import {
   MenuList,
   Spinner,
 } from "@material-tailwind/react";
-import userAv from "../assets/img/userProfile.jpg";
+import userAv from "../assets/img/userProfile.png";
 import * as MaterialIcon from "react-icons/md";
 import { toast } from "react-hot-toast";
 import { useUserProfile } from "../hooks/useUserProfile";
